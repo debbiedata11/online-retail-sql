@@ -5,3 +5,16 @@ Revenue: quantity × unit price on product of non-cancelled invoices, leaving ou
 Cancellation: an invoice whose number starts with "C".
 Still buying: a purchase within 90 days of the last date in the data (a quarter, easy for a shop owner to track).
 Returning customer: two or more non-cancelled invoices on different days, so a same-day split order doesn't count.
+```online-retail-sql/
+├─ README.md            finding first
+├─ data/                raw files; list this folder in .gitignore
+├─ sql/
+│  ├─ 01_load.sql
+│  ├─ 02_profile.sql
+│  ├─ 03_clean.sql
+│  ├─ 04_model.sql
+│  └─ 05_analysis.sql
+├─ outputs/             query results and charts you show
+└─ reports/
+   ├─ cleaning_log.md
+   └─ case_study.pdf ```
