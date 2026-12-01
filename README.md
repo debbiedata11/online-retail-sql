@@ -17,4 +17,5 @@ Returning customer: two or more non-cancelled invoices on different days, so a s
 ├─ outputs/             query results and charts you show
 └─ reports/
    ├─ cleaning_log.md
-   └─ case_study.pdf ```
+   └─ case_study.pdf
+```
